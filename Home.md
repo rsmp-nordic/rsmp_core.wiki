@@ -2,4 +2,4 @@
 
 Please see:
 * Recommendations on [designing an SXL](https://github.com/rsmp-nordic/rsmp_core/wiki/Designing%20an%20SXL)
-* Verifying an executed command
+* [Verifying executed command](https://github.com/rsmp-nordic/rsmp_core/wiki/Verifying-executed-commands)
