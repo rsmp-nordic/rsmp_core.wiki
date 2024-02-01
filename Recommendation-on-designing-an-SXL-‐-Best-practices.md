@@ -26,8 +26,8 @@ The disadvantage with the being able to determine to component identity due
 to a lower level of detail can be compensated with arguments and return
 values.
 
-Reading and writing data
-^^^^^^^^^^^^^^^^^^^^^^^^
+## Reading and writing data
+
 Read and write operations uses different message types in RSMP.
 
 ### Read operation
