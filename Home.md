@@ -1,1 +1,3 @@
-Welcome to the rsmp_core wiki!
+# RSMP Core wiki
+
+## Please see Best practicies
