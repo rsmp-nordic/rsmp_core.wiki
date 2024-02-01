@@ -1,7 +1,7 @@
 # RSMP Core wiki
 
 Please see:
-* Recommendations on [designing an SXL](https://github.com/rsmp-nordic/rsmp_core/wiki/Designing%20an%20SXL)
+* Recommendations on [designing an SXL](https://github.com/rsmp-nordic/rsmp_core/wiki/Designing-an-SXL)
 
 Q&A
 * [Verifying executed commands](https://github.com/rsmp-nordic/rsmp_core/wiki/Verifying-executed-commands)
