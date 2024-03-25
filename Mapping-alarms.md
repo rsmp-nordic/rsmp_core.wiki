@@ -14,11 +14,11 @@ As an extra information we added "externalAlarmCodeId" which is the manufacturer
 
 _Q: Ok, so many internal alarms will map to a single alarm code ID (aka A0001 for example)_
 
-_What about acknowledgements and suspends then? Does a Suspend command block an entire group of alarms (A0001) or should the suspend work on the external alarm code IDs as well? _
+_What about acknowledgements and suspends then? Does a Suspend command block an entire group of alarms (A0001) or should the suspend work on the external alarm code IDs as well?_
 
-_So that a user can suspend some of the messages that belong to A0001 for example?  _
+_So that a user can suspend some of the messages that belong to A0001 for example?_
   
-_And the same with acknowledge? Are we acknowledging a group of alarms (A00001) or the individual externalAlarmcodeIDs ?_
+_And the same with acknowledge? Are we acknowledging a group of alarms (A00001) or the individual externalAlarmcodeIDs?_
 
 
 A: Alarm acknowledge, blocking and suspends uses the same concept. For alarm acknowledge, blocking and suspending - only the RSMP-specific alarm codes are used (e.g. A0001) and external alarms codes aren't taken into account.
