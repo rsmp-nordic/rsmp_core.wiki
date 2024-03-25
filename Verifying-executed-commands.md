@@ -6,7 +6,7 @@ _place?_
 A:
 There several ways to check if a command has failed. If there is an obvious error; e.g. wrong data format; MessageNotAck should be sent back immediately. Basically this tells us that this might be caused by a programming error.
 
-The MessageAck and CommandResponse are sent when the command has been accepted by the traffic controller. The CommandResponse contains the same values of the CommandRequest if the command was successful. If they are not the same values then the command
+The MessageAck and CommandResponse are sent when the command has been accepted by the traffic controller. The value in the CommandRequest is treated like a [set point](http://en.wikipedia.org/wiki/Setpoint\_(control_system).) (also known as a desired value) and the value of the CommandResponse is the actual value. The CommandResponse contains the same values of the CommandRequest if the command was successful. If they are not the same values then the command
 have failed.
 
 (If the security code is incorrect it returns a blank value, otherwise the
