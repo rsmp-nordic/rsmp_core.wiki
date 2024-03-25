@@ -1,4 +1,4 @@
-_Q: Alarms, A0001 for example, are rather generic in the common SUL. _
+_Q: Alarms, A0001 for example, is rather generic in the common SUL._
 
 _In the A0001, we have 4 different alarms that would map to that particular alarm for example. How do we differentiate what kind of hardware error is returned?_
 
