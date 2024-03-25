@@ -8,3 +8,4 @@ Q&A
 * [CommandResponse and MessageAck](https://github.com/rsmp-nordic/rsmp_core/wiki/CommandResponse-and-MessageAck)
 * [Version message and MessageAck](https://github.com/rsmp-nordic/rsmp_core/wiki/Version-message-and-MessageAck)
 * [Missing MessageAck](https://github.com/rsmp-nordic/rsmp_core/wiki/Missing-MessageAck)
+* [Alarms and acknowledgement](https://github.com/rsmp-nordic/rsmp_core/wiki/Version-message-and-MessageAck)
