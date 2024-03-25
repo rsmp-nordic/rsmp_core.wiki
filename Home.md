@@ -13,7 +13,7 @@ Commands:
 * [Command in CommandRequest](https://github.com/rsmp-nordic/rsmp_core/wiki/Command-in-CommandRequest)
 * [All parameters included in a CommandRequest](https://github.com/rsmp-nordic/rsmp_core/wiki/All-parameters-included-in-a-CommandRequest)
 
-Message acknowledment:
+Message acknowledgement:
 * [Version message and MessageAck](https://github.com/rsmp-nordic/rsmp_core/wiki/Version-message-and-MessageAck)
 * [Missing MessageAck](https://github.com/rsmp-nordic/rsmp_core/wiki/Missing-MessageAck)
 * [MessageNotAck and reason](https://github.com/rsmp-nordic/rsmp_core/wiki/MessageNotAck-and-reason)
