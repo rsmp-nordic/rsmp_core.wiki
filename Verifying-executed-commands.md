@@ -3,9 +3,10 @@ _values that we set with the CommandRequest? As a kind of echo? Or should it_
 _return the current state of the variables, before the CommandRequest takes_
 _place?_
 
-A: The CommandResponse is sent when the command has been accepted by the traffic
-controller. The CommandResponse contains the same values of the CommandRequest
-if the command was successful. If they are not the same values then the command
+A:
+There several ways to check if a command has failed. If there is an obvious error; e.g. wrong data format; MessageNotAck should be sent back immediately. Basically this tells us that this might be caused by a programming error.
+
+The CommandResponse is sent when the command has been accepted by the traffic controller. The CommandResponse contains the same values of the CommandRequest if the command was successful. If they are not the same values then the command
 have failed.
 
 (If the security code is incorrect it returns a blank value, otherwise the
