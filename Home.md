@@ -1,7 +1,6 @@
 # RSMP Core wiki
 
 Commands:
-* [Command in CommandRequest](https://github.com/rsmp-nordic/rsmp_core/wiki/Command-in-CommandRequest)
 * [All parameters included in a CommandRequest](https://github.com/rsmp-nordic/rsmp_core/wiki/All-parameters-included-in-a-CommandRequest)
 * [Forced commands and lost connection](https://github.com/rsmp-nordic/rsmp_core/wiki/Forced-commands-and-lost-connection)
 
