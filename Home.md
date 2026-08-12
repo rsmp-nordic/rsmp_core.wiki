@@ -1,7 +1,6 @@
 # RSMP Core wiki
 
 Commands:
-* [Verifying executed commands](https://github.com/rsmp-nordic/rsmp_core/wiki/Verifying-executed-commands)
 * [CommandResponse and MessageAck](https://github.com/rsmp-nordic/rsmp_core/wiki/CommandResponse-and-MessageAck)
 * [Command in CommandRequest](https://github.com/rsmp-nordic/rsmp_core/wiki/Command-in-CommandRequest)
 * [All parameters included in a CommandRequest](https://github.com/rsmp-nordic/rsmp_core/wiki/All-parameters-included-in-a-CommandRequest)
