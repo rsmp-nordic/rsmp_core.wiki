@@ -1,7 +1,6 @@
 # RSMP Core wiki
 
 Alarms:
-* [Remember un-acknowledged alarms during reboot](https://github.com/rsmp-nordic/rsmp_core/wiki/Remember-un%E2%80%90acknowledged-alarms-during-reboot)
 * [Mapping alarms](https://github.com/rsmp-nordic/rsmp_core/wiki/Mapping-alarms)
 * [Alarms and return values](https://github.com/rsmp-nordic/rsmp_core/wiki/Alarms-and-return-values)
 
