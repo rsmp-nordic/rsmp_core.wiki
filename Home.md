@@ -1,8 +1,5 @@
 # RSMP Core wiki
 
-Alarms:
-* [Alarms and return values](https://github.com/rsmp-nordic/rsmp_core/wiki/Alarms-and-return-values)
-
 Commands:
 * [Verifying executed commands](https://github.com/rsmp-nordic/rsmp_core/wiki/Verifying-executed-commands)
 * [CommandResponse and MessageAck](https://github.com/rsmp-nordic/rsmp_core/wiki/CommandResponse-and-MessageAck)
